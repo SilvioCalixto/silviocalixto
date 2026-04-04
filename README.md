@@ -1,23 +1,46 @@
-💫 About Me:
+## **About Me**
 
-Olá! Sou um profissional apaixonado por Tecnologia da Informação com mais de 15 anos de experiência em liderança de equipes. Atualmente, atuo como Gerente de Plantão, liderando uma equipe de mais de 40 colaboradores em controle de qualidade e segurança alimentar.
+Desenvolvedor em formação, com uma base sólida construída fora da tecnologia.<br/>
+<br/>
+Ao longo de mais de 15 anos, atuei na liderança de equipes, resolução de problemas e tomada de decisões em ambientes de alta pressão. Hoje, aplico essa mesma abordagem no desenvolvimento de software: compreender o problema, estruturar a solução e entregar com qualidade.<br/>
 
-O Que Eu Ofereço <br/>
-<br/>
-Liderança e gestão de equipes. <br/>
-Tomada de decisões sob pressão. 
-<br/>
-Compromisso com excelência operacional. <br/>
-Formação em Recursos Humanos e Análise e Desenvolvimento de Sistemas. <br/>
-Conhecimento técnico em programação e segurança da informação. <br/>
-<br/>
-Meu Objetivo <br/>
-<br/>
-Estou sempre atualizado com as tendências tecnológicas e busco aplicar minha paixão pela tecnologia para criar soluções inovadoras que aprimorem operações e atendam às necessidades de negócios. <br/>
+---
 
-Vamos Construir o Futuro Juntos <br/>
-<br/>
-Estou pronto para explorar oportunidades que combinem minha experiência em gestão com minha paixão pela tecnologia. Se você busca um profissional com essa abordagem única, estou à disposição para uma conversa e para contribuir para o sucesso de sua organização. Juntos, podemos construir um futuro empolgante. <br/>
+## **Mentalidade**
+
+• Foco na resolução de problemas reais<br/>
+• Aprendizado contínuo com prática e desenvolvimento de projetos<br/>
+• Evolução constante por meio de disciplina e consistência<br/>
+• Compromisso com entrega e melhoria contínua<br/>
+
+---
+
+## **Stack Principal**
+
+• JavaScript<br/>
+• Node.js<br/>
+• PHP<br/>
+• SQL<br/>
+• HTML5<br/>
+• CSS3<br/>
+
+---
+
+## **Ferramentas e Complementos**
+
+• WordPress<br/>
+• jQuery<br/>
+• Figma<br/>
+• Salesforce (Apex, SOQL, LWC)<br/>
+
+---
+
+## **O que você vai encontrar aqui**
+
+• Projetos práticos de desenvolvimento web<br/>
+• Aplicações funcionais com integração de serviços<br/>
+• Estruturas voltadas à resolução de problemas<br/>
+• Evolução contínua como desenvolvedor<br/> <br/>
 
 
 ## 🌐 Socials:
@@ -30,11 +53,6 @@ Estou pronto para explorar oportunidades que combinem minha experiência em gest
 ![](https://github-readme-streak-stats.herokuapp.com/?user=SilvioCalixto&theme=tokyonight&hide_border=true)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=SilvioCalixto&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
-
-### 😂 Random Dev Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 300px;"/>
 
 ---
 [![](https://visitcount.itsvg.in/api?id=SilvioCalixto&icon=0&color=0)](https://visitcount.itsvg.in)
